@@ -29,6 +29,17 @@ Supported states:
 
 5. Open any GitHub repository pull request list page.
 
+## Example
+
+### Before
+
+<img width="1106" height="802" alt="before" src="https://github.com/user-attachments/assets/7a613bf0-92b3-4be2-9672-a7b6c158843d" />
+
+### After
+
+<img width="1106" height="802" alt="after" src="https://github.com/user-attachments/assets/94c3b619-6c49-4861-a96f-e8c7293b9e61" />
+
+
 ## Notes
 
 - The extension is injected on repository-scoped GitHub pages so it survives GitHub Turbo navigation, but it only renders on pull request list pages.
