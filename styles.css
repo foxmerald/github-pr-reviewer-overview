@@ -1,0 +1,88 @@
+.gh-pr-reviewer-overview-cell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1.9 1 0;
+  min-width: 10ch;
+}
+
+.gh-pr-reviewer-overview-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  min-height: 20px;
+  width: 100%;
+}
+
+.gh-pr-reviewer-overview-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.gh-pr-reviewer-overview-name {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--fgColor-default, #1f2328);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gh-pr-reviewer-overview-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+
+.gh-pr-reviewer-overview-icon svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.gh-pr-reviewer-overview-icon.is-approved {
+  color: var(--fgColor-success, #1a7f37);
+}
+
+.gh-pr-reviewer-overview-icon.is-changes-requested {
+  color: var(--fgColor-danger, #cf222e);
+}
+
+.gh-pr-reviewer-overview-icon.is-reviewed {
+  color: var(--fgColor-muted, #656d76);
+}
+
+.gh-pr-reviewer-overview-icon.is-open {
+  color: var(--fgColor-attention, #9a6700);
+}
+
+.gh-pr-reviewer-overview-empty {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 20px;
+  color: var(--fgColor-muted, #656d76);
+  font-size: 12px;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .js-issue-row > .d-flex.Box-row--drag-hide.position-relative {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 767px) {
+  .gh-pr-reviewer-overview-cell {
+    display: none;
+  }
+}
